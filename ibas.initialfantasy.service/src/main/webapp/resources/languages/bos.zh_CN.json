@@ -449,6 +449,7 @@
         "bo_user_objectcode": "对象类型",
         "bo_user_organization": "数据所属组织",
         "bo_user_password": "密码",
+        "bo_user_new_password": "新密码",
         "bo_user_phone": "电话号码",
         "bo_user_remarks": "备注",
         "bo_user_series": "服务系列",
