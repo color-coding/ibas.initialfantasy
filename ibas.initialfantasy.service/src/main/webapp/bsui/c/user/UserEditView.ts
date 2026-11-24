@@ -164,13 +164,13 @@ namespace initialfantasy {
                                                                                             autocomplete: false,
                                                                                             disableAutofill: true,
                                                                                             type: sap.m.InputType.Password,
-                                                                                            placeholder: ibas.i18n.prop("bo_user_password")
+                                                                                            placeholder: ibas.i18n.prop("bo_user_new_password")
                                                                                         }),
                                                                                         new sap.extension.m.Input("", {
                                                                                             autocomplete: false,
                                                                                             disableAutofill: true,
                                                                                             type: sap.m.InputType.Password,
-                                                                                            placeholder: ibas.i18n.prop("bo_user_password")
+                                                                                            placeholder: ibas.i18n.prop("bo_user_new_password")
                                                                                         })
                                                                                     ]
                                                                                 })
